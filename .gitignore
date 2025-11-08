@@ -1,0 +1,27 @@
+# Android
+android/.gradle/
+android/.idea/
+android/*.iml
+android/local.properties
+android/build/
+android/app/build/
+android/.cxx/
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/venv/
+backend/env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+

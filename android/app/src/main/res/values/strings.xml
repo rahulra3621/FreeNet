@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreeNet</string>
+    <string name="bluetooth_not_supported">Bluetooth is not supported on this device</string>
+    <string name="bluetooth_not_enabled">Please enable Bluetooth</string>
+    <string name="scanning_devices">Scanning for devices…</string>
+    <string name="no_devices_found">No devices found</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="connecting">Connecting…</string>
+    <string name="send_message">Send Message</string>
+    <string name="sync_news">Sync News</string>
+    <string name="message_sent">Message sent</string>
+    <string name="message_received">Message received</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="permission_required">Bluetooth and Location permissions are required</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="enable_bluetooth">Enable Bluetooth</string>
+    <string name="device_name">Device Name</string>
+    <string name="device_address">Device Address</string>
+    <string name="messages">Messages</string>
+    <string name="connected_devices">Connected Devices</string>
+    <string name="enter_message">Enter your message here…</string>
+</resources>
+
